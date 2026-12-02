@@ -1,0 +1,19 @@
+experiment_id: exp05_robustness
+model_id: google/cellgemma-e4b
+model_revision: 6212145e0131d3744171739ea5232afc6aaa7c76
+dtype: bfloat16
+seed: 42
+# H5: Test-time STRING KG conditioning ablation on k562 genetic knockdowns
+kg_ablation:
+  dataset: k562
+  n_target_genes: 20
+  conditions: [true_kg, no_kg, shuffled_kg, decoy_kg]
+  max_new_tokens: 64
+  temperature: 0.0
+# H6: Statistical shortcut & confound controls
+shortcut_controls:
+  rank_order_variants: [canonical, reversed_ood, shuffled_ood]
+  top_k_variants: [250, 500, 1000]
+  pooling_variants: [all_gene_mean, top100_mean, last_token]
+  split_leakage_diagnostic: [gene_disjoint, token_row_leaky]
+output_dir: results/raw/exp05_robustness

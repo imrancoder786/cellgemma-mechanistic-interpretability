@@ -1,0 +1,30 @@
+experiment_id: exp01_official_reproduction
+model_id: google/cellgemma-e4b
+model_revision: 6212145e0131d3744171739ea5232afc6aaa7c76
+dtype: bfloat16
+seed: 42
+examples:
+  - name: tahoe_panobinostat
+    dataset: tahoe
+    cell_idx: 0
+    modality: drug
+    drug_name: Panobinostat
+    smiles: "Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1"
+    concentration_um: 0.5
+    max_new_tokens: 128
+    temperature: 0.7
+  - name: k562_myc_knockdown
+    dataset: k562
+    cell_idx: 0
+    modality: genetic_knockdown
+    target_gene: MYC
+    max_new_tokens: 128
+    temperature: 0.7
+  - name: k562_tp53_knockdown
+    dataset: k562
+    cell_idx: 1
+    modality: genetic_knockdown
+    target_gene: TP53
+    max_new_tokens: 128
+    temperature: 0.7
+output_dir: results/raw/exp01_reproduction

@@ -1,0 +1,15 @@
+experiment_id: exp02_representations
+model_id: google/cellgemma-e4b
+model_revision: 6212145e0131d3744171739ea5232afc6aaa7c76
+dtype: bfloat16
+seed: 42
+# Sampled layers spanning sliding + full attention and KV-producing (0-23) vs KV-shared (24-41)
+layers: [0, 3, 5, 8, 11, 14, 17, 20, 23, 24, 29, 35, 38, 41]
+extract_static_embed_tokens: true
+extract_ple_embeddings: true
+n_pbmc_cells: 240
+top_k_genes: 500
+prompt_mode: source_only_metadata_free
+bootstrap_resamples: 1000
+permutation_resamples: 1000
+output_dir: results/raw/exp02_representations

@@ -1,0 +1,26 @@
+experiment_id: exp03_probing
+model_id: google/cellgemma-e4b
+model_revision: 6212145e0131d3744171739ea5232afc6aaa7c76
+layers: [0, 3, 5, 8, 11, 14, 17, 20, 23, 24, 29, 35, 38, 41]
+seeds: [42, 137, 2026]
+linear_probe:
+  model: logistic_regression_l2
+  C_grid: [0.01, 0.1, 1.0, 10.0]
+  max_iter: 1000
+mlp_probe:
+  hidden_dim: 128
+  epochs: 40
+  lr: 0.001
+  weight_decay: 0.01
+tasks:
+  - name: biological_function_gene_disjoint
+    split_type: gene_disjoint
+    annotation_sources: [MSigDB_Hallmark_2020, Reactome, GO_BP]
+  - name: healthy_cell_type
+    split_type: stratified_cell_disjoint
+    n_classes: 8
+  - name: expression_rank_confound
+    split_type: gene_disjoint
+    target: mean_expression_rank
+shuffled_label_control: true
+output_dir: results/processed/exp03_probing

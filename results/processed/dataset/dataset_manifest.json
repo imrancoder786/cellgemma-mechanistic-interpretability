@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "pbmc_stats": {
+    "total_pbmc_cells": 2638,
+    "aligned_genes_in_pbmc": 11046,
+    "expressed_genes_ge15_cells": 8952,
+    "n_exact_duplicate_cells": 0,
+    "selected_cells": 240,
+    "max_pairwise_cosine_selected": 0.7551,
+    "cell_type_counts": {
+      "CD4 T cells": 40,
+      "CD14+ Monocytes": 40,
+      "B cells": 40,
+      "CD8 T cells": 40,
+      "NK cells": 40,
+      "FCGR3A+ Monocytes": 40
+    },
+    "split_counts": {
+      "train": 144,
+      "test": 48,
+      "val": 48
+    },
+    "unique_genes_in_240_panel_top500": 8415,
+    "genes_appearing_ge10_cells_in_panel": 2396,
+    "coexpr_pca_explained_var_64": 0.10138765722513199
+  },
+  "annotation_counts": {
+    "cellgemma_genes": 19721,
+    "hallmark": 50,
+    "reactome": 1194,
+    "go_bp": 1681,
+    "string_genes": 19043,
+    "gene_splits": {
+      "train": 11832,
+      "val": 3944,
+      "test": 3945
+    }
+  },
+  "kg_ablation_targets": [
+    "MYC",
+    "TP53",
+    "CDK4",
+    "E2F1",
+    "RPL5",
+    "RPS6",
+    "HSP90AA1",
+    "STAT3",
+    "BCL2L1",
+    "MAPK1",
+    "MTOR",
+    "HDAC1",
+    "EP300",
+    "BRCA1",
+    "MDM2",
+    "CCND1",
+    "NPM1",
+    "GAPDH",
+    "ACTB"
+  ]
+}

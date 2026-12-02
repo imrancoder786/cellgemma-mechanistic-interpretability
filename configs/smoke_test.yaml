@@ -1,0 +1,11 @@
+experiment_id: exp00_smoke_test
+model_id: google/cellgemma-e4b
+model_revision: 6212145e0131d3744171739ea5232afc6aaa7c76
+dtype: bfloat16
+seed: 42
+sample_layers: [0, 5, 11, 17, 23, 29, 35, 41]
+max_new_tokens: 24
+temperature: 0.0
+verify_hook_invariance: true
+max_retries: 2
+output_dir: results/raw/exp00_smoke_test

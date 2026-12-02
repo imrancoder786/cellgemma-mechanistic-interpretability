@@ -22,16 +22,16 @@ CellGemma (`google/cellgemma-e4b`) weights are **15.46 GB on disk** (`14.40 GB` 
 
 ## 2. Budget Ceilings vs. Actual Spending
 
-| Phase | Max Allocation (PI Ceiling) | Estimated Cost (Consolidated A100) | Actual Cost | Status |
+| Phase | Max Allocation (PI Ceiling) | Estimated Cost (Consolidated A100) | Actual Cost (Est.) | Status |
 |---|---:|---:|---:|---|
-| Phase 0–2 & 5: Literature, Architecture Audit, Hypotheses, Dataset Curation | `$0.00` (CPU) | `$0.00` | `$0.00` | IN PROGRESS (CPU) |
-| Phase 3: GPU environment validation & smoke tests | `$3.00` | `$0.40` (~8 min) | `$0.00` | PLANNED |
-| Phase 4: Baseline & official inference reproduction | `$7.00` | `$0.50` (~10 min) | `$0.00` | PLANNED |
-| Phase 6–8: Representation extraction & probing (extraction on GPU; probing on CPU) | `$12.00` | `$1.50` (~30 min) | `$0.00` | PLANNED |
-| Phase 9: Controlled causal interpretability interventions | `$15.00` | `$1.50` (~30 min) | `$0.00` | PLANNED |
-| Phase 10: Robustness, shortcut & STRING KG controls | `$8.00` | `$1.00` (~20 min) | `$0.00` | PLANNED |
-| Emergency reserve | `$5.00` | `$0.00` | `$0.00` | RESERVED |
-| **Total** | **`$50.00`** (of `$54.00` avail.) | **`~$4.90`** | **`$0.00`** | **UNDER BUDGET** |
+| Phase 0–2 & 5: Literature, Architecture Audit, Hypotheses, Dataset Curation | `$0.00` (CPU) | `$0.00` | `$0.00` | COMPLETED (CPU) |
+| Phase 3: GPU environment validation & smoke tests | `$3.00` | `$0.40` | `$0.10` (~2.0 min incl. load) | COMPLETED (A100) |
+| Phase 4: Baseline & official inference reproduction | `$7.00` | `$0.50` | `$0.09` (~1.9 min) | COMPLETED (A100) |
+| Phase 6–8: Representation extraction & probing (extraction on GPU; probing on CPU) | `$12.00` | `$1.50` | `$0.21` (~4.5 min GPU + free CPU) | COMPLETED |
+| Phase 9: Controlled causal interpretability interventions | `$15.00` | `$1.50` | `$0.15` (~3.1 min GPU + free CPU) | COMPLETED |
+| Phase 10: Robustness, shortcut & STRING KG controls | `$8.00` | `$1.00` | `$0.61` (~12.9 min GPU + free CPU) | COMPLETED |
+| Emergency reserve | `$5.00` | `$0.00` | `$0.00` | UNUSED |
+| **Total** | **`$50.00`** (of `$54.00` avail.) | **`~$4.90`** | **`~$1.16` (24.53 min @ $2.84/hr)** | **97.7% UNDER CEILING (~$52.84 left)** |
 
 ---
 
@@ -39,4 +39,6 @@ CellGemma (`google/cellgemma-e4b`) weights are **15.46 GB on disk** (`14.40 GB` 
 
 | Timestamp (UTC) | Event | Hardware | Duration | Est. Cost | Cumulative Cost | Remaining Credits |
 |---|---|---|---:|---:|---:|---:|
-| 2026-12-02 16:07 | Session start, Phase 0 & Phase 1 CPU audit | Workspace CPU | ongoing | `$0.00` | `$0.00` | `$54.00` |
+| 2026-12-02 16:07 | Session start, Phase 0–2 & Phase 5 CPU work | Workspace CPU | ~52 min | `$0.00` | `$0.00` | `$54.00` |
+| 2026-12-02 17:04 | Consolidated Stages A–E (`run_all_gpu_experiments.py`, GPU auto-stopped after run) | 1× A100 80GB (`a100x1-4c32g`) | `24.53 min` (`1,472s`) | `~$1.16` | `~$1.16` | `~$52.84` |
+| 2026-12-02 17:29 | Exp 1–5 CPU stats, 6 publication figures, peer review, reports, HF sync | Workspace CPU | ~55 min | `$0.00` | `~$1.16` | `~$52.84` |

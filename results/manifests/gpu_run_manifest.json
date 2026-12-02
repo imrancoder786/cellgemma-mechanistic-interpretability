@@ -1,0 +1,107 @@
+{
+  "model_id": "google/cellgemma-e4b",
+  "load_sec": 120.11,
+  "total_gpu_sec": 1472.02,
+  "peak_vram_gb": 20.938,
+  "stage_a": {
+    "status": "PASSED",
+    "device_name": "NVIDIA A100-SXM4-80GB",
+    "cuda_version": "12.8",
+    "torch_version": "2.11.0+cu128",
+    "prompt_seq_len": 4128,
+    "exact_bit_equal": true,
+    "max_abs_logit_diff": 0.0,
+    "captured_shapes": {
+      "0": [
+        1,
+        1,
+        2560
+      ],
+      "5": [
+        1,
+        1,
+        2560
+      ],
+      "11": [
+        1,
+        1,
+        2560
+      ],
+      "17": [
+        1,
+        1,
+        2560
+      ],
+      "23": [
+        1,
+        1,
+        2560
+      ],
+      "29": [
+        1,
+        1,
+        2560
+      ],
+      "35": [
+        1,
+        1,
+        2560
+      ],
+      "41": [
+        1,
+        1,
+        2560
+      ]
+    },
+    "peak_vram_gb": 20.938,
+    "elapsed_sec": 2.8
+  },
+  "stage_b_status": "PASSED",
+  "stage_c": {
+    "n_cells_extracted": 240,
+    "n_panel_genes": 8415,
+    "n_shared_occurrences": 8381,
+    "n_tracked_shared_genes": 40,
+    "sampled_layers": [
+      0,
+      3,
+      5,
+      8,
+      11,
+      14,
+      17,
+      20,
+      23,
+      24,
+      29,
+      35,
+      38,
+      41
+    ],
+    "peak_vram_gb": 20.938,
+    "elapsed_sec": 269.06
+  },
+  "stage_d": {
+    "n_rows": 756,
+    "n_prompts": 12,
+    "layers": [
+      2,
+      5,
+      14,
+      17,
+      23,
+      24,
+      29,
+      38,
+      41
+    ],
+    "peak_vram_gb": 20.938,
+    "elapsed_sec": 188.31
+  },
+  "stage_e": {
+    "n_kg_rows": 76,
+    "n_test_cells_h6": 48,
+    "peak_vram_gb": 20.938,
+    "elapsed_sec": 771.53
+  }
+}

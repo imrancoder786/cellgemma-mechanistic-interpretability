@@ -1,0 +1,5 @@
+condition,n_targets,kl_gene_mean,kl_gene_ci_low,kl_gene_ci_high,gen_jaccard_mean,gen_jaccard_ci_low,gen_jaccard_ci_high,top20_logit_jaccard,true_partner_copy_rate,true_partner_ci,decoy_partner_copy_rate,decoy_partner_ci,target_self_pred_rate
+true_kg,19,0.0,0.0,0.0,1.0,1.0,1.0,1.0,0.0033,"[0.0000, 0.0082]",0.0066,"[0.0016, 0.0133]",0.2105
+no_kg,19,2.9603,2.0258,4.0812,0.1993,0.1366,0.2757,0.2077,0.0066,"[0.0016, 0.0131]",0.0033,"[0.0000, 0.0083]",0.0526
+shuffled_kg,19,4.4407,3.1224,5.9078,0.193,0.1398,0.25,0.16,0.0099,"[0.0033, 0.0181]",0.0049,"[0.0000, 0.0099]",0.2632
+decoy_kg,19,4.3959,3.6078,5.3456,0.1558,0.1033,0.2194,0.1477,0.0049,"[0.0000, 0.0099]",0.0033,"[0.0000, 0.0082]",0.2632

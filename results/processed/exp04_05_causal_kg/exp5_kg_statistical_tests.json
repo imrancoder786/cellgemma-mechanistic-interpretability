@@ -1,0 +1,8 @@
+{
+  "decoy_kg_vs_no_kg_kl_diff": 1.4356,
+  "decoy_kg_vs_no_kg_p": 0.000125885009765625,
+  "decoy_partner_copy_gain_under_decoy_kg": -0.0033,
+  "decoy_partner_copy_p": 0.2578990352923395,
+  "true_partner_copy_drop_under_no_kg": -0.0033,
+  "true_partner_copy_p": 0.4142161782425253
+}

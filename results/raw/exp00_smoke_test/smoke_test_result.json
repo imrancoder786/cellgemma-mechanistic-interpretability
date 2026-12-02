@@ -1,0 +1,53 @@
+{
+  "status": "PASSED",
+  "device_name": "NVIDIA A100-SXM4-80GB",
+  "cuda_version": "12.8",
+  "torch_version": "2.11.0+cu128",
+  "prompt_seq_len": 4128,
+  "exact_bit_equal": true,
+  "max_abs_logit_diff": 0.0,
+  "captured_shapes": {
+    "0": [
+      1,
+      1,
+      2560
+    ],
+    "5": [
+      1,
+      1,
+      2560
+    ],
+    "11": [
+      1,
+      1,
+      2560
+    ],
+    "17": [
+      1,
+      1,
+      2560
+    ],
+    "23": [
+      1,
+      1,
+      2560
+    ],
+    "29": [
+      1,
+      1,
+      2560
+    ],
+    "35": [
+      1,
+      1,
+      2560
+    ],
+    "41": [
+      1,
+      1,
+      2560
+    ]
+  },
+  "peak_vram_gb": 20.938,
+  "elapsed_sec": 2.8
+}

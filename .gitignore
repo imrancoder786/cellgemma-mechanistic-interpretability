@@ -1,0 +1,9 @@
+# Exclude large binary activation caches and Python bytecode from Git
+*.npz
+__pycache__/
+*.pyc
+.DS_Store
+logs/*.log
+results/processed/dataset/pbmc_eval_cells.json
+results/processed/dataset/gene_annotations.json
+results/raw/exp02_representations/shared_gene_occurrences_meta.json

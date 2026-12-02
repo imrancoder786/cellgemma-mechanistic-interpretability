@@ -1,0 +1,376 @@
+{
+  "status": "PASSED",
+  "cases": [
+    {
+      "case": "tahoe_panobinostat",
+      "dataset": "tahoe",
+      "sampled_response": "+H3-3B -MDM2 +H1-0 -SERPINE1 +DHRS2 -CA12 +HSPA5 -NDRG1 +HSP90AA1 -PTPRJ +RRM2 -FNDC3B +MKI67 -SMAD3 +ARL6IP1 -GRB10 +RPS5 -SPTBN1 +NOLC1 -SOD2 +ACTG1 -PDE4D +TOP2A -KANSL1 +SAT1 -GBE1 +JPT1 -USP34 +HSP90B1 -AKT3 +ALDOA -PTK2 +AREG -NRIP1 +CALM2 -CBLB +PABPC1 -BIRC6 +MYH9 -SLC41A2 +ZSWIM6 -CHD2 +DDX21 -ITSN2 +PRKDC -IGFBP3 +FUS -CD44 +CRISPLD2 -FMNL2 +TUFT1 -ZNF292 +CALR -UBR5 +SPTAN1 -STRN3 +MLEC -ITGB1 +CALM1 -PARD3 +HSP90AB1 -USP9Y +HYCC1 -TRPM7",
+      "greedy_response": "+HSP90AA1 -MDM2 +H1-0 -CA12 +H3-3B -SMAD3 +DHRS2 -FNDC3B +ARL6IP1 -PTPRJ +JPT1 -GRB10 +MKI67 -NDRG1 +TOP2A -SPTBN1 +CALM2 -SOD2 +CALM1 -SERPINE1 +AREG -GBE1 +RRM2 -PTK2 +CENPF -USP34 +ZSWIM6 -PDE4D +ALDOA -PARD3 +ACTG1 -KANSL1 +RPS5 -AKT3 +MYH9 -CBLB +HSP90B1 -NRIP1 +NOLC1 -FMNL2 +DDX5 -ITSN2 +HSPA5 -USP3 +CALR -BIRC6 +PABPC1 -TRPM7 +PRKDC -STRN3 +ACSL3 -USP9Y +TPM3 -SLC41A2 +SPTAN1 -CD44 +CLU -NPEPPS +RPL35 -KYNU +CFL1 -IGFBP3 +NCL -CHD2",
+      "n_generated_tokens_sampled": 128,
+      "n_parsed_up": 32,
+      "n_parsed_down": 32,
+      "parsed_up_top10": [
+        "H3-3B",
+        "H1-0",
+        "DHRS2",
+        "HSPA5",
+        "HSP90AA1",
+        "RRM2",
+        "MKI67",
+        "ARL6IP1",
+        "RPS5",
+        "NOLC1"
+      ],
+      "parsed_down_top10": [
+        "MDM2",
+        "SERPINE1",
+        "CA12",
+        "NDRG1",
+        "PTPRJ",
+        "FNDC3B",
+        "SMAD3",
+        "GRB10",
+        "SPTBN1",
+        "SOD2"
+      ],
+      "pred_expr_min": 0.0,
+      "pred_expr_max": 1.761144995689392,
+      "lfc_min": -0.2558659315109253,
+      "lfc_max": 0.20076513290405273,
+      "non_negative_verified": true,
+      "top_reconstructed_up": [
+        [
+          "MYH9",
+          0.2008
+        ],
+        [
+          "HSP90AA1",
+          0.1889
+        ],
+        [
+          "HSP90AB1",
+          0.1735
+        ],
+        [
+          "PPP1R15A",
+          0.1442
+        ],
+        [
+          "NCL",
+          0.1238
+        ],
+        [
+          "NPM1",
+          0.1219
+        ],
+        [
+          "ARL6IP1",
+          0.1163
+        ],
+        [
+          "HSPA8",
+          0.114
+        ],
+        [
+          "RPS12",
+          0.114
+        ],
+        [
+          "MKI67",
+          0.1133
+        ]
+      ],
+      "top_reconstructed_down": [
+        [
+          "SERPINE1",
+          -0.2559
+        ],
+        [
+          "FNDC3B",
+          -0.2192
+        ],
+        [
+          "NDRG1",
+          -0.2093
+        ],
+        [
+          "MT-CO3",
+          -0.2026
+        ],
+        [
+          "CA12",
+          -0.1788
+        ],
+        [
+          "MDM2",
+          -0.1751
+        ],
+        [
+          "PDE4D",
+          -0.1717
+        ],
+        [
+          "MT-ND1",
+          -0.1685
+        ],
+        [
+          "MT-ATP6",
+          -0.1499
+        ],
+        [
+          "PTPRJ",
+          -0.1431
+        ]
+      ],
+      "elapsed_sec": 36.7
+    },
+    {
+      "case": "k562_myc_knockdown",
+      "dataset": "k562",
+      "sampled_response": "+BLVRB -VIM +HBZ -FTL +HEMGN -SKIC8 +HBG2 -RRP9 +GYPB -CNBP +CMAS -ABCE1 +SERPINB6 -ATAD3A +H1-2 -GRSF1 +H2BC11 -UCHL5 +CHI3L2 -NDUFAF2 +ALAS2 -RPS10 +CCND3 -EBPL +GYPC -PPAT +SLC25A37 -RRP9 +NENF -BZW2 +ZDHHC4 -NOLC1 +LGALS1 -MRPS23 +WSB1 -TCOF1 +HBA1 -PMPCA +FAM210B -CLNS1A +H1-10 -CMBL +ATP6V1F -KPNB1 +COX8A -TKT +PRDX5 -HMGA1 +H2BC9 -SRRD +EIF2AK1 -PAICS +ANAPC11 -CCT3 +SH3BGRL3 -PHB2 +ACP5 -SRM +CDC42BPA -COMT +BLOC1S1 -RSL1D1 +GSTM3 -PEBP1",
+      "greedy_response": "+GYPB -VIM +BLVRB -WDR43 +HBZ -RRP1B +ALAS2 -TSR1 +SLC25A37 -PSMG1 +HBG2 -NDUFAF2 +CRYM -TIMM10 +HBG1 -DCTPP1 +CPXM1 -MRPL15 +LGALS1 -PPAT +CCND3 -MGST1 +SH3BGRL3 -EIF2B3 +UROD -PAICS +CTSL -PPID +TSC22D1 -GLRX2 +IDH2 -ZNRD2 +GYPC -NOP16 +NENF -YRDC +FAM210B -LYAR +ACP5 -TOMM5 +TRAPPC6A -MRPS26 +MYL4 -DNAJC2 +CD63 -PHB1 +PRDX5 -NOLC1 +ATP6V1F -HOXB9 +PSAP -PABPC4 +APOE -RSL1D1 +H3-3A -DDX21 +C17ORF99 -VDAC1 +SMIM1 -POLR2H +RHCE -PHB2 +FAXDC2 -UCHL5",
+      "n_generated_tokens_sampled": 128,
+      "n_parsed_up": 32,
+      "n_parsed_down": 32,
+      "parsed_up_top10": [
+        "BLVRB",
+        "HBZ",
+        "HEMGN",
+        "HBG2",
+        "GYPB",
+        "CMAS",
+        "SERPINB6",
+        "H1-2",
+        "H2BC11",
+        "CHI3L2"
+      ],
+      "parsed_down_top10": [
+        "VIM",
+        "FTL",
+        "SKIC8",
+        "RRP9",
+        "CNBP",
+        "ABCE1",
+        "ATAD3A",
+        "GRSF1",
+        "UCHL5",
+        "NDUFAF2"
+      ],
+      "pred_expr_min": 0.0,
+      "pred_expr_max": 5.631271839141846,
+      "lfc_min": -0.2597668170928955,
+      "lfc_max": 0.30233269929885864,
+      "non_negative_verified": true,
+      "top_reconstructed_up": [
+        [
+          "TXNIP",
+          0.3023
+        ],
+        [
+          "BTG1",
+          0.2928
+        ],
+        [
+          "DDIT3",
+          0.2071
+        ],
+        [
+          "BTG2",
+          0.2019
+        ],
+        [
+          "PSAP",
+          0.1768
+        ],
+        [
+          "SLC3A2",
+          0.1653
+        ],
+        [
+          "CD63",
+          0.1589
+        ],
+        [
+          "MDK",
+          0.1589
+        ],
+        [
+          "FTH1",
+          0.1571
+        ],
+        [
+          "S100A11",
+          0.1535
+        ]
+      ],
+      "top_reconstructed_down": [
+        [
+          "PTMA",
+          -0.2598
+        ],
+        [
+          "HSPE1",
+          -0.2364
+        ],
+        [
+          "HSPA8",
+          -0.2264
+        ],
+        [
+          "H1-2",
+          -0.2256
+        ],
+        [
+          "HSPD1",
+          -0.2197
+        ],
+        [
+          "FABP5",
+          -0.2088
+        ],
+        [
+          "NCL",
+          -0.2017
+        ],
+        [
+          "H1-5",
+          -0.1916
+        ],
+        [
+          "FKBP4",
+          -0.1913
+        ],
+        [
+          "H2AZ1",
+          -0.1909
+        ]
+      ],
+      "elapsed_sec": 37.68
+    },
+    {
+      "case": "k562_tp53_knockdown",
+      "dataset": "k562",
+      "sampled_response": "+HBZ -GADD45GIP1 +HBG1 -PKM +HBG2 -IPO5 +BLVRB -PPIF +ALAS2 -ACAT2 +SLC25A37 -ENO1 +MYL4 -COMT +HBA1 -NOP16 +GYPB -PPA1 +HEMGN -HSPD1 +ASAH1 -DHX9 +FEZ1 -NME1 +CTSL -ZMYND19 +PSAP -PRDX1 +NENF -RAN +CPXM1 -MIF +HBE1 -NDUFS6 +CRYM -SRM +FADS1 -VDAC1 +FAM210B -CCDC85B +COL18A1 -CYCS +C17ORF99 -PRDX4 +RHCE -YRDC +SLC7A8 -RRS1 +FAXDC2 -CTAG2 +UROS -EIF1AX +LBH -FABP5 +POLD4 -DKC1 +APOC1 -EBNA1BP2 +SLC4A1 -EIF4A1 +BTG2 -SERBP1 +ASRGL1 -PPP1R14B",
+      "greedy_response": "+HBZ -PKM +HBG2 -NOP16 +BLVRB -CCDC85B +HBG1 -ZMYND19 +SLC25A37 -CTAG2 +ALAS2 -CDC45 +HBA1 -H1-3 +HEMGN -SLC39A3 +MYL4 -DCTPP1 +GYPB -VDAC1 +CRYM -ACTB +SLC7A8 -ENO1 +CPXM1 -COMT +FEZ1 -FABP5 +CTSL -UBE2N +BTG2 -PYCR1 +NENF -TOMM40 +MT-CYB -ANP32E +FAM83A -YRDC +FADS1 -GADD45GIP1 +FAM210B -AHSA1 +PSAP -PPIF +SLC4A1 -ACAT2 +C17ORF99 -MRPL3 +HBA2 -EBNA1BP2 +RHCE -NOP56 +FAXDC2 -DDX21 +UROS -TPI1 +LBH -EIF4G1 +RELN -SERBP1 +ACP5 -MIF +GYPC -EIF4A1",
+      "n_generated_tokens_sampled": 128,
+      "n_parsed_up": 32,
+      "n_parsed_down": 32,
+      "parsed_up_top10": [
+        "HBZ",
+        "HBG1",
+        "HBG2",
+        "BLVRB",
+        "ALAS2",
+        "SLC25A37",
+        "MYL4",
+        "HBA1",
+        "GYPB",
+        "HEMGN"
+      ],
+      "parsed_down_top10": [
+        "GADD45GIP1",
+        "PKM",
+        "IPO5",
+        "PPIF",
+        "ACAT2",
+        "ENO1",
+        "COMT",
+        "NOP16",
+        "PPA1",
+        "HSPD1"
+      ],
+      "pred_expr_min": 0.0,
+      "pred_expr_max": 5.685513973236084,
+      "lfc_min": -0.2597668170928955,
+      "lfc_max": 0.30233269929885864,
+      "non_negative_verified": true,
+      "top_reconstructed_up": [
+        [
+          "TXNIP",
+          0.3023
+        ],
+        [
+          "BTG1",
+          0.2928
+        ],
+        [
+          "SH3BGRL3",
+          0.2332
+        ],
+        [
+          "DDIT3",
+          0.2071
+        ],
+        [
+          "LGALS1",
+          0.1888
+        ],
+        [
+          "SLC3A2",
+          0.1653
+        ],
+        [
+          "CD63",
+          0.1589
+        ],
+        [
+          "MDK",
+          0.1589
+        ],
+        [
+          "FTH1",
+          0.1571
+        ],
+        [
+          "S100A11",
+          0.1535
+        ]
+      ],
+      "top_reconstructed_down": [
+        [
+          "PTMA",
+          -0.2598
+        ],
+        [
+          "HSPE1",
+          -0.2364
+        ],
+        [
+          "IPO5",
+          -0.2322
+        ],
+        [
+          "HSPA8",
+          -0.2264
+        ],
+        [
+          "NCL",
+          -0.2017
+        ],
+        [
+          "H1-5",
+          -0.1916
+        ],
+        [
+          "FKBP4",
+          -0.1913
+        ],
+        [
+          "H2AZ1",
+          -0.1909
+        ],
+        [
+          "APOC1",
+          -0.1906
+        ],
+        [
+          "C1QBP",
+          -0.1903
+        ]
+      ],
+      "elapsed_sec": 37.37
+    }
+  ],
+  "peak_vram_gb": 20.938,
+  "total_elapsed_sec": 111.92
+}

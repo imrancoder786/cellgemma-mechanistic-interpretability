@@ -1,0 +1,2770 @@
+{
+  "hub": {
+    "model_id": "google/cellgemma-e4b",
+    "sha": "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "last_modified": "2026-12-01 13:21:17+00:00",
+    "license": "apache-2.0",
+    "num_files": 51,
+    "safetensor_shards": [
+      {
+        "rfilename": "model-00001-of-00003.safetensors",
+        "size": null
+      },
+      {
+        "rfilename": "model-00002-of-00003.safetensors",
+        "size": null
+      },
+      {
+        "rfilename": "model-00003-of-00003.safetensors",
+        "size": null
+      }
+    ],
+    "total_weight_gb": 0.0,
+    "decoder_datasets": [
+      "dong",
+      "emeraldbay",
+      "hepg2",
+      "jurkat",
+      "k562",
+      "l1000",
+      "norman",
+      "parse",
+      "rpe1",
+      "sciplex",
+      "tahoe",
+      "tisch",
+      "vcc"
+    ]
+  },
+  "meta_model": {
+    "model_class": "Gemma4ForCausalLM",
+    "config": {
+      "transformers_version": "5.25.0",
+      "architectures": [
+        "Gemma4ForCausalLM"
+      ],
+      "output_hidden_states": false,
+      "return_dict": true,
+      "dtype": "bfloat16",
+      "chunk_size_feed_forward": 0,
+      "is_encoder_decoder": false,
+      "id2label": {
+        "0": "LABEL_0",
+        "1": "LABEL_1"
+      },
+      "label2id": {
+        "LABEL_0": 0,
+        "LABEL_1": 1
+      },
+      "problem_type": null,
+      "vocab_size": 282240,
+      "hidden_size": 2560,
+      "intermediate_size": 10240,
+      "num_hidden_layers": 42,
+      "num_attention_heads": 8,
+      "num_key_value_heads": 2,
+      "head_dim": 256,
+      "hidden_activation": "gelu_pytorch_tanh",
+      "max_position_embeddings": 131072,
+      "initializer_range": 0.02,
+      "rms_norm_eps": 1e-06,
+      "use_cache": true,
+      "pad_token_id": 0,
+      "eos_token_id": 1,
+      "bos_token_id": 2,
+      "tie_word_embeddings": true,
+      "rope_parameters": {
+        "full_attention": {
+          "partial_rotary_factor": 0.25,
+          "rope_theta": 1000000.0,
+          "rope_type": "proportional"
+        },
+        "sliding_attention": {
+          "rope_theta": 10000.0,
+          "rope_type": "default"
+        }
+      },
+      "attention_bias": false,
+      "attention_dropout": 0.0,
+      "sliding_window": 512,
+      "layer_types": [
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "sliding_attention",
+        "full_attention"
+      ],
+      "final_logit_softcapping": 30.0,
+      "use_bidirectional_attention": null,
+      "vocab_size_per_layer_input": 282240,
+      "hidden_size_per_layer_input": 256,
+      "attention_k_eq_v": false,
+      "num_kv_shared_layers": 18,
+      "enable_moe_block": false,
+      "use_double_wide_mlp": false,
+      "num_experts": null,
+      "top_k_experts": null,
+      "moe_intermediate_size": null,
+      "_name_or_path": "google/cellgemma-e4b",
+      "audio_token_id": null,
+      "boa_token_id": null,
+      "boi_token_id": null,
+      "eoa_token_id": null,
+      "eoi_token_id": null,
+      "image_token_id": null,
+      "model_type": "gemma4_text",
+      "output_attentions": false,
+      "per_layer_config": {
+        "05": {
+          "head_dim": 512
+        },
+        "11": {
+          "head_dim": 512
+        },
+        "17": {
+          "head_dim": 512
+        },
+        "23": {
+          "head_dim": 512
+        },
+        "29": {
+          "head_dim": 512
+        },
+        "35": {
+          "head_dim": 512
+        },
+        "41": {
+          "head_dim": 512
+        }
+      }
+    },
+    "total_params": 7730531328,
+    "token_embed_params": 722534400,
+    "ple_embed_params": 3034644480,
+    "non_embed_backbone_params": 3973352448,
+    "top_level_children": {
+      "embed_tokens": "Gemma4TextScaledWordEmbedding",
+      "layers": "ModuleList",
+      "norm": "Gemma4RMSNorm",
+      "rotary_emb": "Gemma4TextRotaryEmbedding",
+      "embed_tokens_per_layer": "Gemma4TextScaledWordEmbedding",
+      "per_layer_model_projection": "Linear",
+      "per_layer_projection_norm": "Gemma4RMSNorm"
+    },
+    "sample_layers": {
+      "layer_00": {
+        "layer_type": "sliding_attention",
+        "submodules": {
+          "self_attn": "Gemma4TextAttention",
+          "mlp": "Gemma4TextMLP",
+          "input_layernorm": "Gemma4RMSNorm",
+          "post_attention_layernorm": "Gemma4RMSNorm",
+          "pre_feedforward_layernorm": "Gemma4RMSNorm",
+          "post_feedforward_layernorm": "Gemma4RMSNorm",
+          "act_fn": "GELUTanh",
+          "per_layer_input_gate": "Linear",
+          "per_layer_projection": "Linear",
+          "post_per_layer_input_norm": "Gemma4RMSNorm"
+        },
+        "param_shapes": {
+          "self_attn.q_proj.weight": [
+            2048,
+            2560
+          ],
+          "self_attn.q_norm.weight": [
+            256
+          ],
+          "self_attn.k_norm.weight": [
+            256
+          ],
+          "self_attn.k_proj.weight": [
+            512,
+            2560
+          ],
+          "self_attn.v_proj.weight": [
+            512,
+            2560
+          ],
+          "self_attn.o_proj.weight": [
+            2560,
+            2048
+          ],
+          "mlp.gate_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.up_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.down_proj.weight": [
+            2560,
+            10240
+          ],
+          "input_layernorm.weight": [
+            2560
+          ],
+          "post_attention_layernorm.weight": [
+            2560
+          ],
+          "pre_feedforward_layernorm.weight": [
+            2560
+          ],
+          "post_feedforward_layernorm.weight": [
+            2560
+          ],
+          "per_layer_input_gate.weight": [
+            256,
+            2560
+          ],
+          "per_layer_projection.weight": [
+            2560,
+            256
+          ],
+          "post_per_layer_input_norm.weight": [
+            2560
+          ]
+        }
+      },
+      "layer_05": {
+        "layer_type": "full_attention",
+        "submodules": {
+          "self_attn": "Gemma4TextAttention",
+          "mlp": "Gemma4TextMLP",
+          "input_layernorm": "Gemma4RMSNorm",
+          "post_attention_layernorm": "Gemma4RMSNorm",
+          "pre_feedforward_layernorm": "Gemma4RMSNorm",
+          "post_feedforward_layernorm": "Gemma4RMSNorm",
+          "act_fn": "GELUTanh",
+          "per_layer_input_gate": "Linear",
+          "per_layer_projection": "Linear",
+          "post_per_layer_input_norm": "Gemma4RMSNorm"
+        },
+        "param_shapes": {
+          "self_attn.q_proj.weight": [
+            4096,
+            2560
+          ],
+          "self_attn.q_norm.weight": [
+            512
+          ],
+          "self_attn.k_norm.weight": [
+            512
+          ],
+          "self_attn.k_proj.weight": [
+            1024,
+            2560
+          ],
+          "self_attn.v_proj.weight": [
+            1024,
+            2560
+          ],
+          "self_attn.o_proj.weight": [
+            2560,
+            4096
+          ],
+          "mlp.gate_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.up_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.down_proj.weight": [
+            2560,
+            10240
+          ],
+          "input_layernorm.weight": [
+            2560
+          ],
+          "post_attention_layernorm.weight": [
+            2560
+          ],
+          "pre_feedforward_layernorm.weight": [
+            2560
+          ],
+          "post_feedforward_layernorm.weight": [
+            2560
+          ],
+          "per_layer_input_gate.weight": [
+            256,
+            2560
+          ],
+          "per_layer_projection.weight": [
+            2560,
+            256
+          ],
+          "post_per_layer_input_norm.weight": [
+            2560
+          ]
+        }
+      },
+      "layer_23": {
+        "layer_type": "full_attention",
+        "submodules": {
+          "self_attn": "Gemma4TextAttention",
+          "mlp": "Gemma4TextMLP",
+          "input_layernorm": "Gemma4RMSNorm",
+          "post_attention_layernorm": "Gemma4RMSNorm",
+          "pre_feedforward_layernorm": "Gemma4RMSNorm",
+          "post_feedforward_layernorm": "Gemma4RMSNorm",
+          "act_fn": "GELUTanh",
+          "per_layer_input_gate": "Linear",
+          "per_layer_projection": "Linear",
+          "post_per_layer_input_norm": "Gemma4RMSNorm"
+        },
+        "param_shapes": {
+          "self_attn.q_proj.weight": [
+            4096,
+            2560
+          ],
+          "self_attn.q_norm.weight": [
+            512
+          ],
+          "self_attn.k_norm.weight": [
+            512
+          ],
+          "self_attn.k_proj.weight": [
+            1024,
+            2560
+          ],
+          "self_attn.v_proj.weight": [
+            1024,
+            2560
+          ],
+          "self_attn.o_proj.weight": [
+            2560,
+            4096
+          ],
+          "mlp.gate_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.up_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.down_proj.weight": [
+            2560,
+            10240
+          ],
+          "input_layernorm.weight": [
+            2560
+          ],
+          "post_attention_layernorm.weight": [
+            2560
+          ],
+          "pre_feedforward_layernorm.weight": [
+            2560
+          ],
+          "post_feedforward_layernorm.weight": [
+            2560
+          ],
+          "per_layer_input_gate.weight": [
+            256,
+            2560
+          ],
+          "per_layer_projection.weight": [
+            2560,
+            256
+          ],
+          "post_per_layer_input_norm.weight": [
+            2560
+          ]
+        }
+      },
+      "layer_24": {
+        "layer_type": "sliding_attention",
+        "submodules": {
+          "self_attn": "Gemma4TextAttention",
+          "mlp": "Gemma4TextMLP",
+          "input_layernorm": "Gemma4RMSNorm",
+          "post_attention_layernorm": "Gemma4RMSNorm",
+          "pre_feedforward_layernorm": "Gemma4RMSNorm",
+          "post_feedforward_layernorm": "Gemma4RMSNorm",
+          "act_fn": "GELUTanh",
+          "per_layer_input_gate": "Linear",
+          "per_layer_projection": "Linear",
+          "post_per_layer_input_norm": "Gemma4RMSNorm"
+        },
+        "param_shapes": {
+          "self_attn.q_proj.weight": [
+            2048,
+            2560
+          ],
+          "self_attn.q_norm.weight": [
+            256
+          ],
+          "self_attn.o_proj.weight": [
+            2560,
+            2048
+          ],
+          "mlp.gate_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.up_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.down_proj.weight": [
+            2560,
+            10240
+          ],
+          "input_layernorm.weight": [
+            2560
+          ],
+          "post_attention_layernorm.weight": [
+            2560
+          ],
+          "pre_feedforward_layernorm.weight": [
+            2560
+          ],
+          "post_feedforward_layernorm.weight": [
+            2560
+          ],
+          "per_layer_input_gate.weight": [
+            256,
+            2560
+          ],
+          "per_layer_projection.weight": [
+            2560,
+            256
+          ],
+          "post_per_layer_input_norm.weight": [
+            2560
+          ]
+        }
+      },
+      "layer_41": {
+        "layer_type": "full_attention",
+        "submodules": {
+          "self_attn": "Gemma4TextAttention",
+          "mlp": "Gemma4TextMLP",
+          "input_layernorm": "Gemma4RMSNorm",
+          "post_attention_layernorm": "Gemma4RMSNorm",
+          "pre_feedforward_layernorm": "Gemma4RMSNorm",
+          "post_feedforward_layernorm": "Gemma4RMSNorm",
+          "act_fn": "GELUTanh",
+          "per_layer_input_gate": "Linear",
+          "per_layer_projection": "Linear",
+          "post_per_layer_input_norm": "Gemma4RMSNorm"
+        },
+        "param_shapes": {
+          "self_attn.q_proj.weight": [
+            4096,
+            2560
+          ],
+          "self_attn.q_norm.weight": [
+            512
+          ],
+          "self_attn.o_proj.weight": [
+            2560,
+            4096
+          ],
+          "mlp.gate_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.up_proj.weight": [
+            10240,
+            2560
+          ],
+          "mlp.down_proj.weight": [
+            2560,
+            10240
+          ],
+          "input_layernorm.weight": [
+            2560
+          ],
+          "post_attention_layernorm.weight": [
+            2560
+          ],
+          "pre_feedforward_layernorm.weight": [
+            2560
+          ],
+          "post_feedforward_layernorm.weight": [
+            2560
+          ],
+          "per_layer_input_gate.weight": [
+            256,
+            2560
+          ],
+          "per_layer_projection.weight": [
+            2560,
+            256
+          ],
+          "post_per_layer_input_norm.weight": [
+            2560
+          ]
+        }
+      }
+    },
+    "layer_inventory": [
+      {
+        "layer": 0,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 1,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 2,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 3,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 4,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 5,
+        "layer_type": "full_attention",
+        "params": 106182144,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": [
+          1024,
+          2560
+        ],
+        "v_proj_shape": [
+          1024,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 6,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 7,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 8,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 9,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 10,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 11,
+        "layer_type": "full_attention",
+        "params": 106182144,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": [
+          1024,
+          2560
+        ],
+        "v_proj_shape": [
+          1024,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 12,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 13,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 14,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 15,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 16,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 17,
+        "layer_type": "full_attention",
+        "params": 106182144,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": [
+          1024,
+          2560
+        ],
+        "v_proj_shape": [
+          1024,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 18,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 19,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 20,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 21,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 22,
+        "layer_type": "sliding_attention",
+        "params": 93074432,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": [
+          512,
+          2560
+        ],
+        "v_proj_shape": [
+          512,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 23,
+        "layer_type": "full_attention",
+        "params": 106182144,
+        "has_k_proj": true,
+        "has_v_proj": true,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": [
+          1024,
+          2560
+        ],
+        "v_proj_shape": [
+          1024,
+          2560
+        ],
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 24,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 25,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 26,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 27,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 28,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 29,
+        "layer_type": "full_attention",
+        "params": 100938752,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 30,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 31,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 32,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 33,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 34,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 35,
+        "layer_type": "full_attention",
+        "params": 100938752,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 36,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 37,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 38,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 39,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 40,
+        "layer_type": "sliding_attention",
+        "params": 90452736,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          2048,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          2048
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      },
+      {
+        "layer": 41,
+        "layer_type": "full_attention",
+        "params": 100938752,
+        "has_k_proj": false,
+        "has_v_proj": false,
+        "q_proj_shape": [
+          4096,
+          2560
+        ],
+        "k_proj_shape": null,
+        "v_proj_shape": null,
+        "o_proj_shape": [
+          2560,
+          4096
+        ],
+        "mlp_gate_shape": [
+          10240,
+          2560
+        ]
+      }
+    ],
+    "safetensors_num_tensors": 665,
+    "safetensors_total_size_bytes": 15461062740,
+    "layers_with_k_proj_in_safetensors": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "model_repr_snippet": "Gemma4ForCausalLM(\n  (model): Gemma4TextModel(\n    (embed_tokens): Gemma4TextScaledWordEmbedding(282240, 2560, padding_idx=0)\n    (layers): ModuleList(\n      (0-4): 5 x Gemma4TextDecoderLayer(\n        (self_attn): Gemma4TextAttention(\n          (q_proj): Linear(in_features=2560, out_features=2048, bias=False)\n          (q_norm): Gemma4RMSNorm()\n          (k_norm): Gemma4RMSNorm()\n          (v_norm): Gemma4RMSNorm()\n          (k_proj): Linear(in_features=2560, out_features=512, bias=False)\n          (v_proj): Linear(in_features=2560, out_features=512, bias=False)\n          (o_proj): Linear(in_features=2048, out_features=2560, bias=False)\n        )\n        (mlp): Gemma4TextMLP(\n          (gate_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (up_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (down_proj): Linear(in_features=10240, out_features=2560, bias=False)\n          (act_fn): GELUTanh()\n        )\n        (input_layernorm): Gemma4RMSNorm()\n        (post_attention_layernorm): Gemma4RMSNorm()\n        (pre_feedforward_layernorm): Gemma4RMSNorm()\n        (post_feedforward_layernorm): Gemma4RMSNorm()\n        (act_fn): GELUTanh()\n        (per_layer_input_gate): Linear(in_features=2560, out_features=256, bias=False)\n        (per_layer_projection): Linear(in_features=256, out_features=2560, bias=False)\n        (post_per_layer_input_norm): Gemma4RMSNorm()\n      )\n      (5): Gemma4TextDecoderLayer(\n        (self_attn): Gemma4TextAttention(\n          (q_proj): Linear(in_features=2560, out_features=4096, bias=False)\n          (q_norm): Gemma4RMSNorm()\n          (k_norm): Gemma4RMSNorm()\n          (v_norm): Gemma4RMSNorm()\n          (k_proj): Linear(in_features=2560, out_features=1024, bias=False)\n          (v_proj): Linear(in_features=2560, out_features=1024, bias=False)\n          (o_proj): Linear(in_features=4096, out_features=2560, bias=False)\n        )\n        (mlp): Gemma4TextMLP(\n          (gate_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (up_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (down_proj): Linear(in_features=10240, out_features=2560, bias=False)\n          (act_fn): GELUTanh()\n        )\n        (input_layernorm): Gemma4RMSNorm()\n        (post_attention_layernorm): Gemma4RMSNorm()\n        (pre_feedforward_layernorm): Gemma4RMSNorm()\n        (post_feedforward_layernorm): Gemma4RMSNorm()\n        (act_fn): GELUTanh()\n        (per_layer_input_gate): Linear(in_features=2560, out_features=256, bias=False)\n        (per_layer_projection): Linear(in_features=256, out_features=2560, bias=False)\n        (post_per_layer_input_norm): Gemma4RMSNorm()\n      )\n      (6-10): 5 x Gemma4TextDecoderLayer(\n        (self_attn): Gemma4TextAttention(\n          (q_proj): Linear(in_features=2560, out_features=2048, bias=False)\n          (q_norm): Gemma4RMSNorm()\n          (k_norm): Gemma4RMSNorm()\n          (v_norm): Gemma4RMSNorm()\n          (k_proj): Linear(in_features=2560, out_features=512, bias=False)\n          (v_proj): Linear(in_features=2560, out_features=512, bias=False)\n          (o_proj): Linear(in_features=2048, out_features=2560, bias=False)\n        )\n        (mlp): Gemma4TextMLP(\n          (gate_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (up_proj): Linear(in_features=2560, out_features=10240, bias=False)\n          (down_proj): Linear(in_features=10240, out_features=2560, bias=False)\n          (act_fn): GELU"
+  },
+  "tokenizer": {
+    "tokenizer_class": "GemmaTokenizer",
+    "vocab_size_property": 282240,
+    "len_tokenizer": 282240,
+    "num_added_vocab": 20279,
+    "num_tokens_id_ge_262144": 20096,
+    "first_20_extended": [
+      [
+        "OXSM",
+        262144
+      ],
+      [
+        "KBTBD7",
+        262145
+      ],
+      [
+        "PKDREJ",
+        262146
+      ],
+      [
+        "BAIAP2L1",
+        262147
+      ],
+      [
+        "SLC25A36",
+        262148
+      ],
+      [
+        "OR52E1",
+        262149
+      ],
+      [
+        "DNAJC17",
+        262150
+      ],
+      [
+        "TPD52",
+        262151
+      ],
+      [
+        "TSGA10",
+        262152
+      ],
+      [
+        "SPMIP8",
+        262153
+      ],
+      [
+        "PPM1B",
+        262154
+      ],
+      [
+        "OR11H2",
+        262155
+      ],
+      [
+        "SERPINH1",
+        262156
+      ],
+      [
+        "MAGEA10",
+        262157
+      ],
+      [
+        "DCAF12L2",
+        262158
+      ],
+      [
+        "SDCCAG8",
+        262159
+      ],
+      [
+        "ITGA2",
+        262160
+      ],
+      [
+        "DNAJC9",
+        262161
+      ],
+      [
+        "TUBGCP3",
+        262162
+      ],
+      [
+        "SRP9",
+        262163
+      ]
+    ],
+    "last_20_extended": [
+      [
+        "<unused_extra_355>",
+        282220
+      ],
+      [
+        "<unused_extra_356>",
+        282221
+      ],
+      [
+        "<unused_extra_357>",
+        282222
+      ],
+      [
+        "<unused_extra_358>",
+        282223
+      ],
+      [
+        "<unused_extra_359>",
+        282224
+      ],
+      [
+        "<unused_extra_360>",
+        282225
+      ],
+      [
+        "<unused_extra_361>",
+        282226
+      ],
+      [
+        "<unused_extra_362>",
+        282227
+      ],
+      [
+        "<unused_extra_363>",
+        282228
+      ],
+      [
+        "<unused_extra_364>",
+        282229
+      ],
+      [
+        "<unused_extra_365>",
+        282230
+      ],
+      [
+        "<unused_extra_366>",
+        282231
+      ],
+      [
+        "<unused_extra_367>",
+        282232
+      ],
+      [
+        "<unused_extra_368>",
+        282233
+      ],
+      [
+        "<unused_extra_369>",
+        282234
+      ],
+      [
+        "<unused_extra_370>",
+        282235
+      ],
+      [
+        "<unused_extra_371>",
+        282236
+      ],
+      [
+        "<unused_extra_372>",
+        282237
+      ],
+      [
+        "<unused_extra_373>",
+        282238
+      ],
+      [
+        "<unused_extra_374>",
+        282239
+      ]
+    ],
+    "extended_first_char_top10": [
+      [
+        "C",
+        2198
+      ],
+      [
+        "S",
+        1975
+      ],
+      [
+        "T",
+        1721
+      ],
+      [
+        "P",
+        1687
+      ],
+      [
+        "A",
+        1351
+      ],
+      [
+        "M",
+        1106
+      ],
+      [
+        "R",
+        973
+      ],
+      [
+        "G",
+        831
+      ],
+      [
+        "N",
+        811
+      ],
+      [
+        "Z",
+        806
+      ]
+    ],
+    "special_tokens": {
+      "bos_token": [
+        "<bos>",
+        2
+      ],
+      "eos_token": [
+        "<eos>",
+        1
+      ],
+      "pad_token": [
+        "<pad>",
+        0
+      ],
+      "turn_start": [
+        "<|turn>",
+        105
+      ],
+      "turn_end": [
+        "<turn|>",
+        106
+      ]
+    },
+    "gene_tokenization_examples": {
+      "MYC": {
+        "bare": [
+          [
+            277135,
+            "MYC"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            277135,
+            "MYC"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            277135,
+            "MYC"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            277135,
+            "MYC"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            277135,
+            "MYC"
+          ]
+        ]
+      },
+      "TP53": {
+        "bare": [
+          [
+            278352,
+            "TP53"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            278352,
+            "TP53"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            278352,
+            "TP53"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            278352,
+            "TP53"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            278352,
+            "TP53"
+          ]
+        ]
+      },
+      "CD274": {
+        "bare": [
+          [
+            279820,
+            "CD274"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            279820,
+            "CD274"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            279820,
+            "CD274"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            279820,
+            "CD274"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            279820,
+            "CD274"
+          ]
+        ]
+      },
+      "GAPDH": {
+        "bare": [
+          [
+            267394,
+            "GAPDH"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            267394,
+            "GAPDH"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            267394,
+            "GAPDH"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            267394,
+            "GAPDH"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            267394,
+            "GAPDH"
+          ]
+        ]
+      },
+      "ACTB": {
+        "bare": [
+          [
+            275609,
+            "ACTB"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            275609,
+            "ACTB"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            275609,
+            "ACTB"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            275609,
+            "ACTB"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            275609,
+            "ACTB"
+          ]
+        ]
+      },
+      "MT-CO1": {
+        "bare": [
+          [
+            277650,
+            "MT-CO1"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            277650,
+            "MT-CO1"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            277650,
+            "MT-CO1"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            277650,
+            "MT-CO1"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            277650,
+            "MT-CO1"
+          ]
+        ]
+      },
+      "RPL13A": {
+        "bare": [
+          [
+            278753,
+            "RPL13A"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            278753,
+            "RPL13A"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            278753,
+            "RPL13A"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            278753,
+            "RPL13A"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            278753,
+            "RPL13A"
+          ]
+        ]
+      },
+      "GPNMB": {
+        "bare": [
+          [
+            279833,
+            "GPNMB"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            279833,
+            "GPNMB"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            279833,
+            "GPNMB"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            279833,
+            "GPNMB"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            279833,
+            "GPNMB"
+          ]
+        ]
+      },
+      "BCL2L11": {
+        "bare": [
+          [
+            262270,
+            "BCL2L11"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            262270,
+            "BCL2L11"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            262270,
+            "BCL2L11"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            262270,
+            "BCL2L11"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            262270,
+            "BCL2L11"
+          ]
+        ]
+      },
+      "EGFR": {
+        "bare": [
+          [
+            272125,
+            "EGFR"
+          ]
+        ],
+        "leading_space": [
+          [
+            236743,
+            "\u2581"
+          ],
+          [
+            272125,
+            "EGFR"
+          ]
+        ],
+        "plus": [
+          [
+            236862,
+            "+"
+          ],
+          [
+            272125,
+            "EGFR"
+          ]
+        ],
+        "minus": [
+          [
+            236772,
+            "-"
+          ],
+          [
+            272125,
+            "EGFR"
+          ]
+        ],
+        "space_plus": [
+          [
+            900,
+            "\u2581+"
+          ],
+          [
+            272125,
+            "EGFR"
+          ]
+        ]
+      }
+    },
+    "cell_sentence_tokens": [
+      [
+        278924,
+        "MT-CO3"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        275711,
+        "RPLP1"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        263393,
+        "RPL19"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        276289,
+        "MT-CO2"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        277650,
+        "MT-CO1"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        266592,
+        "RPS27"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        278753,
+        "RPL13A"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        274129,
+        "RPS29"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        272220,
+        "EEF1A1"
+      ],
+      [
+        236743,
+        "\u2581"
+      ],
+      [
+        280819,
+        "RPS12"
+      ]
+    ],
+    "residual_sentence_tokens": [
+      [
+        236862,
+        "+"
+      ],
+      [
+        262270,
+        "BCL2L11"
+      ],
+      [
+        753,
+        "\u2581-"
+      ],
+      [
+        262386,
+        "OR10A4"
+      ],
+      [
+        900,
+        "\u2581+"
+      ],
+      [
+        280138,
+        "DDX4"
+      ],
+      [
+        753,
+        "\u2581-"
+      ],
+      [
+        271895,
+        "FZD6"
+      ],
+      [
+        900,
+        "\u2581+"
+      ],
+      [
+        266959,
+        "FAT3"
+      ],
+      [
+        753,
+        "\u2581-"
+      ],
+      [
+        279375,
+        "MEOX1"
+      ]
+    ]
+  },
+  "assets": {
+    "controls_datasets": [
+      "tahoe",
+      "k562"
+    ],
+    "controls_summary": {
+      "tahoe": {
+        "num_cells": 100,
+        "num_genes": 19720,
+        "cell_keys": [
+          "cell_id",
+          "prompt_sentence",
+          "expression"
+        ],
+        "sample_cell_meta": {
+          "cell_id": "95_006_105-lib_1873",
+          "prompt_sentence": "SERPINE1 FNDC3B NDRG1 GAPDH MDM2 MT-ND4 ANXA2 SPTBN1 PDE4D SMAD3 ITGB1 CA12 MYO1E PTK2 SPAG9 FTL GOLGA4 MT-ND5 USP34 TMSB10 CHD2 FMNL2 BIRC6 GBE1 PABPC1 ACTG1 MT-CO1 SOD2 PTPRJ HELZ PARD3 GRB10 EIF1 RAB1A KANSL1 NAV2 KDM3A TRPM7 ARHGAP26 FLNB FTH1 AKT3 ZCCHC7 RICTOR HERC4 FAM107B UBR5 ARIH1 SEC31A TRIO AKAP13 NBAS RPS19 ITSN2 PRRC2C P4HB SUCO RPS6 KMT2C CBLB VIM TTC3 ARHGAP5 ANKRD11 IGFBP3 CLINT1 LDHA P4HA1 USP15 ALDH1A1 PSME4 SLC41A2 KYNU SLC25A37 USP3 ADAM17 WSB1 FA2H TPT1 CANX UBA6 VPS13C HSP90B1 NFAT5 ERO1A RB1CC1 AKAP12 NPEPPS CD44 MT-CO3 PIK3C2A DENND4A ACBD3 STRN3 ETNK1 VMP1 CRIM1 LRP1 ESYT2 TNKS TRA2A HSP90AB1 SETD5 TTC17 CLTC MACF1 NAP1L1 OGA ZNF292 MT-ATP6 NF1 HDLBP KCTD9 AKAP9 TKT UBC PAFAH1B1 UBE2O NUP58 ABTB2 BNIP3L TNIP1 HNRNPC PTMA ZFAND6 DENND1A PDLIM5 USP9Y GOLGB1 SBF2 TAOK1 RAP1B KDM2A NAMPT VCL MINDY2 SEC24A ZNF638 BIRC3 NUFIP2 MON2 RPLP1 NRIP1 ASPH TXNRD1 SCD MT-ND1 APP FGD6 SEPTIN2 RBM39 PTBP3 JMJD1C TNFAIP8 NOP58 PKM KMT2E TM9SF3 MKLN1 CERT1 ZBTB20 RNF145 RASA2 CMIP ADM IGF1R GPATCH2L RBM25 EEF2 PGK1 TAX1BP1 PDCD6IP MORF4L2 BHLHE40 STC1 COPA MET FBXO11 CNOT2 ANKRD17 COG5 ELL2 NCOA3 PUM2 SRRM2 TFG TJP1 MED13 INSIG2 DGKD LUC7L3 IGFBP4 RBPJ SAT1 BASP1 ASH1L FBXL2 USP9X MAP3K2 TM4SF1 DENND4C HUWE1 KTN1 PICALM MSI2 POLR2A MAP2K1 EXT1 RPS3 NCOR1 EIF4A1 AGAP1 RPL12 EFNA5 ATP1B1 COPB1 VEZT TBC1D8 SHOC2 STAT3 IBTK TRIP12 NPC1 TAF1D ATRX GGNBP2 IQGAP1 HIF1A ITCH RPL26 SF3B1 PTPRM TMEM165 MYO1B S100A6 AP3B1 DOCK5 NBEAL1 MAP1B YEATS2 AUTS2 PTPN12 GOSR1 MT-ND2 GBF1 PCBP2 PPP1R15B ACTN4 RPS16 PCSK5 ATP2B1 GSK3B RPL23 PRKCA CDC27 GPRC5A ASAP1 KMT2A ZFAND3 LOXL2 BTG1 RAB5A KCMF1 MYO9A SPDYA CTBP2 SP100 PCNX1 SRP54 LMNA TANK ADAM10 LRRFIP1 ANXA4 PPFIA1 P4HA2 RTN4 LRPPRC ZSWIM6 MATR3 RPS6KC1 PDE10A ELF2 IMMP2L SCFD1 RAB10 NUP214 SEPTIN9 RPS13 RPS24 RPL13A EFL1 EIF2AK3 FNBP4 SMG1 YWHAZ WDR45B MLLT10 ADAR SOS1 ITGA2 KCNMA1 ECPAS DYNC1H1 KDM6A DCBLD2 RABGEF1 TBK1 TDRD7 LCOR RPL37A ANO6 OXSR1 KPNB1 ZNF654 PCM1 SEPTIN7 ACTB PHC3 TBC1D23 RPL15 NCOA1 IRAK2 RRBP1 TAF15 RPS8 PHF21A NEDD4 CCDC47 ARFGEF1 SMYD3 PPP6R3 CLK1 CALU LONP2 WDPCP HNRNPH1 BAZ2A ARL5B GARS1 EIF5B GPI WDR43 PRELID2 OPTN MBD5 RAB2A SMC5 AFF4 UBE2E2 MYOF JAK1 ZNF148 RPLP0 RARS1 MARCHF6 RPL28 RSF1 IARS1 EPS8 RAB8B TSC22D2 AGFG1 CUL3 PNPLA8 HNRNPA2B1 CSNK1G1 CSNK1A1 TAS2R14 MARCHF7 WASF2 CORO1C QKI BZW1 TOP1 ZNF207 PDE8A MICU1 SEC23IP AFTPH PALM2AKAP2 UBA2 TNFRSF10B MTREX CELF1 CAST RPL19 HNRNPU UBR2 UBAP1 MARK3 WWTR1 PIAS1 TMOD3 ASCC3 NAP1L4 PAN3 RAB7A FAM13A WAC MAP2K4 UBE2E1 CTNNA1 BCL2L1 PSAP RPS6KA3 XPO1 WDFY1 RPL35A KIF16B GCC2 GOLM2 NDEL1 AHI1 MORF4L1 CCNY RPS23 EIF3A KIAA1958 SQSTM1 ANKRD12 STAG2 ZFC3H1 TBC1D5 ADGRG6 ADAM9 CHD9 PPP3R1 ARID4B DNAJC25 GPBP1 RAB3GAP1 ZC3H15 AOPEP NR6A1 GLS ACTR3 NCL ALDOA MAP3K13 NGLY1 NT5C2 THOC2 NPM1 GPCPD1 PDS5A KAT6A RNF213 RPL4 EXOC6B ANKIB1 USP8 RPLP2 CDC73 VPS13A EIF4G2 SERPINB1 FAM120A HM13 SEC22A ANKHD1 PNISR BRWD3 NCOA7 TMEM131 BRAF LPGAT1 PTBP2 LRBA GPATCH8 HIPK2 HIVEP2 RNMT SND1 HILPDA S100A10 FNIP1 USP53 NUP160 HERC1 DST RPL37 DENND5A LMAN1 MEMO1 EEF1D TENT2 PHKB CPD CHD1 DMXL2 BDP1 DYM RBM33 STAT1 AHNAK GIGYF2 CCNI CDK13 TGFBR1 LRCH3 MEF2A KDM4C HSPD1 CDCA2 EP400 ARPC2 DNAJC1 PIKFYVE EIF2A ANXA5 THSD4 CNNM2 ARID2 APAF1 GOSR2 TNFRSF10D PLOD2 MT2A ATXN2 RPS2 TMEM123 URI1 AP2B1 ATG10 AGO3 TNRC6B BTAF1 NKTR DUSP5 EHBP1 NUCKS1 PTPRF BRWD1 USP47 ACTR2 EVI5 PPP2R2A SEMA4B OSMR RHOQ TNRC6A PALLD DDB1 SSH2 RERE SLC38A2 RIGI SMURF1 ENO1 HSPA5 ROCK1 ZNF609 CYLD AKR1B1 UBE3A STAU1 YWHAE RPL8 CEP350 ITGAV FOXJ3 SAMD4A NIPBL ELOVL7 MAP4K5 SLMAP SPP1 VDAC1 EIF2S3 OLA1 HNRNPA1 PHF20L1 PSEN1 LSM14A ZEB1 EIF3M NRCAM RPS27L HMGA1 HECTD1 NINJ1 MLLT3 KLF6 CD46 GPR107 ERBIN UMAD1 AFF1 NFKBIA PJA2 DCAF7 SRBD1 TASOR2 FAF2 UACA SHTN1 ITPR3 RAPGEF6 SCAF11 TVP23C AFDN DLG1 SPATS2L FBXW11 EIF2AK2 SRPK1 SAMD8 RPS12 MAP4K3 DNAJC3 TARS3 EIF3H SHB IL6ST LIMS1 SETX ZZEF1 PPP4R2 SIPA1L3 RYBP MT-CYB KHDRBS1 CPNE8 FAR1 KIF21A DMTF1 CD55 ZDHHC17 STRAP POU2F1 KIF5B RPL11 GPC6 N4BP2L2 RACK1 SLC6A6 YTHDC1 LRRFIP2 SUPT6H NEMF CAPZA2 SERINC3 AKAP10 MYH9 MCL1 CAPN2 SSH1 UGP2 PPP1R21 RCOR1 SRSF11 APLP2 NEDD4L TBC1D22A MSN SLC31A1 SOS2 ATP11B NUB1 XRN2 SFSWAP SPG7 VPS54 RALGAPA2 BMPR2 TMCC1 SPATS2 TNPO3 IKBIP PLEKHB2 RNF149 GORASP2 PCMTD1 TRPC4AP MED13L LARGE1 PATJ SEC62 EML4 ANXA1 WDR26 HK2 UBE2D3 EIF4B FBXO34 SNX14 KDM5B ERC1 ZNFX1 SFXN1 ATG7 VPS53 RIOK3 ATM CIR1 NUMB YWHAG SKIC3 CARS1 SETD2 AKR1C2 RAI14 FTO UBE2H MINK1 PTP4A2 RAB6A HIPK3 RIPK2 XIAP RPL9 ATXN1 NEK7 ARID4A ATL2 METTL15 VPS35 DHX36 WDFY3 CNOT4 RNF216 BABAM2 SNX13 TOM1L2 NRF1 GFPT1 SREBF2 CLASP1 SHANK2 TNKS2 RIF1 EZR MGAT5 ERLEC1 IGF2BP2 USP37 PIP4K2A DYNC1I2 TCERG1 SDCCAG8 ARL6IP1 MIB1 KIAA1217 CHM TM9SF2 ARF4 TMF1 SLC25A5 HECTD4 TP53BP2 TGFBI SIK3 PHLDB2 RPL5 RPS11 USP10 CAPZB ARL8B RPS14 ZNF644 OSBPL8 RELCH SEC24D AP1G1 TFPI2 B4GALT1 PRKAR1A MAP1LC3B RLIM GDI2 SON RALGAPA1 DIAPH2 AVL9 XRN1 RNF10 PPP2R5E CCL5 APPBP2 UBE2R2 RPL32 SEC63 PALS1 CREBRF B2M CTNND1 GNAS ABCA5 NBN NUP98 TAB2 KLF7 TMEM263 NSD3 GMCL1 ANKRD33B PLD1 UBE3C RASA1 APPL1 MBNL1 TMBIM6 PTPRA PPIG BTBD10 CASC3 TNS1 SEC23A WDFY2 PRRC2B EXOC4 XRCC5 ABL2 ADK SSR1 USP25 TCF7L2 GARRE1 TUT4 SPTY2D1 SPPL2A FLNA PDK1 MAP7 TPR RPL36A DDX3Y HNRNPUL1 XPNPEP1 HPRT1 PRAG1 CEP95 FBXL20 RAB3GAP2 ATP2C1 NUP153 PHIP HSD17B12 SESTD1 RNF24 RHPN2 PTEN DYNC1LI2 CSNK2A1 KRT81 PNRC1 DHRSX PMM2 ATF4 PFN1 PPFIBP1 PKN2 PIBF1 GNB1 TOR1AIP2 NCKAP1 RAD23B RPS4X PRPF8 PPP1R12B PDIA5 RBMX TENT4A BBX ARFGEF2 PPM1D DSTN DICER1 NR3C1 FXR1 CDC42BPB PRKD3 SREK1 CEBPZ ZMIZ1 ACAP2 MNT KDM5A TXNDC11 SGMS1 TOP2B FAM177A1 LTN1 DDX60L MAPK8 TGM2 CYTH1 PGM3 RPL7A MPHOSPH10 ATF2 HGSNAT YBX1 LARP4B RTN3 YTHDF3 HSPA4 SEC11A PNPT1 RAD21 VEGFA MDM4 RUFY2 CREBBP ARF1 GALNT11 ZBTB43 HEATR5B KLC1 STRN CDK6 RPS25 RSRC2 SCYL2 YES1 GPHN NSUN2 ANKLE2 DHX9 GON4L ELF3 SNX1 BTRC VRK2 CCNL1 ANKRD28 XPC TMEM39A TRAF3 SMURF2 U2SURP OSBPL9 SLCO1B3 SCAF8 HIP1 EEF1G EGLN1 RPL13 ATRN RO60 VPS13B GOLT1B PRRC1 DYRK1A PITPNC1 KLHDC10 CASK TOP2A SNX6 PTPN1 UBE2Z PAPOLA DPY19L1 COP1 RSL1D1 VPS41 TANC2 ZFYVE16 WDR72 ABLIM1 RLF SLCO1B3-SLCO1B7 IPO7 ZMYM2 EIF3E MAP3K20 CDK19 DDX17 MAP4 RPL34 UBR3 MYL12B CTNNB1 TASP1 FBXO22 CNOT6 PTGES3 CD99 PTPN14 ATP5F1B KRT18 PSMF1 DDB2 FAM117B PLS3 FCHSD2 RGS17 PDZD8 GATAD2B MFF SS18 AMPD3 USP48 PLEKHA8 TCEA1 RAD51B JARID2 EEA1 TRMT11"
+        },
+        "expr0_nonzero": 7723,
+        "expr0_max": 2.0170109272003174
+      },
+      "k562": {
+        "num_cells": 100,
+        "num_genes": 18238,
+        "cell_keys": [
+          "cell_id",
+          "prompt_sentence",
+          "expression"
+        ],
+        "sample_cell_meta": {
+          "cell_id": "GGGACCTGTCATGGCC-1",
+          "prompt_sentence": "MT-CO3 MT-CO2 MT-CO1 MT-ND4 MT-ATP6 FTL EEF1A1 RPLP1 RPS12 MT-CYB MT-ND1 RPS3 RPS8 MT-ND3 RPS27A RPS23 RPLP0 YBX1 RPL19 RPSA FTH1 RPS15 RPS19 RPL10 MT-ND2 RPL18A RPL11 PTMA NPM1 RPS4X RPL37 RPS14 RPL18 RPL32 HSP90AB1 RPL13 RPL15 RPL3 RPL8 RANBP1 RPL41 RPL14 TPT1 RPL12 RPL28 RPL7 RPL39 RPS15A RPL5 ACTB RPL34 RPS7 RPL37A RPL9 RPL6 RPS24 RPS6 RPS28 HSP90AA1 GAPDH HSPD1 RPL21 NCL RPS16 RACK1 RPL36 RPL13A RPL29 RPS13 RPL35 SET RPL4 RPS27 RPL10A TUBA1B H2AZ1 RPS21 RPS5 RPL26 MT-ND5 UQCRH RPL30 RPS11 EEF2 PRDX1 HNRNPA2B1 RAN HMGB1 HBG2 RPLP2 RPL35A RPL22 NACA H3-3A RPL23A HMGA1 RPL17 UBA52 HSPE1 GP1BB NME2 OAZ1 RPS29 EEF1G H3-3B CHCHD2 RPL23 GSTP1 HSPA8 HNRNPU ATP5MC3 ENO1 RPL24 BTF3 FAU MIF PPIA APOE SERBP1 RPL27 HMGN1 STMN1 PFN1 H4C3 ANP32B HNRNPC PA2G4 CCT5 CFL1 RPL36A HINT1 CALR RPL38 SLC25A3 PTGES3 RPS26 ATP5F1B ATP5F1E LDHB CCT3 NDUFS5 RPL27A SFPQ NAP1L1 C1QBP HNRNPA1 UBE2L3 PSMA7 COX4I1 POMP EIF4A1 NME1 SDF2L1 TOMM20 PRELID1 H1-2 PABPC1 MT-ND4L PPA1 HSP90B1 SNRPB PSMB2 PEBP1 PRDX6 TXN VIM EIF1 CCT6A PSMB5 RPS20 HSPA9 MARCKSL1 TOMM6 ATP5MG BSG MT-ND6 SUMO2 SUB1 SNRPD1 SNRPE TPI1 TCP1 SKP1 XRCC5 ATP5MC2 GPX4 SRSF3 ODC1 TMSB4X NDUFC2 ATP5PF HBZ PRAME SRSF2 GNAS PHB1 HNRNPA3 RPS10 EIF3E CCT2 HNRNPD SRSF7 UQCRB YDJC ATP5MF LCP1 TMA7 SNU13 KPNB1 CYCS SRSF9 SLC25A5 ATP5F1D CACYBP ANP32A PAICS SNRPG SRP14 EIF3M TIMM13 APOC1 MYL6 CALM2 UBB PPM1G CKB PARK7 PRKDC MDH2 RSL1D1 PRRC2C IGF2BP1 TKT ATP5MC1 MRPL41 NDUFAB1 PPP1R14B UBC ATP5PO TOMM40 HSPA4 LSM7 RNPS1 SOD1 COX5A HMGB2 PRMT1 COX7A2 SRM PSMG1 NDUFB9 EIF3I COX6B1 SSB EIF4B HNRNPDL DDX46 UQCRQ RPL31 HNRNPAB SRP9 RAC1 SON GADD45GIP1 ATP5F1A PCLAF PSMA4 PTP4A2 FUS VDAC2 CCNI PSMB1 TMEM14B YWHAB SSBP1 NDUFA13 RBM39 CDC45 HNRNPF CMBL HBG1 SF3B1 EIF1AX OSTC GHITM CCT4 UBAC1 H2AZ2 CNBP NASP TOMM5 SNRPF CCT7 COX7C SERF2 PRDX2 DDX17 THRAP3 ARPC3 MRPS15 HMGN2 TAGLN2 EIF3H SF3B6 TUFM COX6A1 APRT MICOS10 NDUFB2 CD63 HNRNPM HNRNPK XRCC6 TUBA1C NDUFA4 KRT18 COMT UFD1 EIF4G2 SYNCRIP DHX9 RBM8A IPO5 H1-4 PRKAR2B PSMA6 NUDC MTDH NOLC1 UQCR10 UBL5 LSM4 STIP1 BANF1 ERH GNG5 MAPK1 DDX21 ARPC1B VDAC1 TOMM7 RBBP4 MRPL14 SMARCC1 ARGLU1 SRRM2 CBX3 PNN PDIA3 TRIR LRPPRC PSMD8 COX7B BRK1 SUPT16H PITX1 DNAJC8 HSPA5 UQCR11 NDUFS6 YWHAZ PRDX3 CLTC MCM4 MAGOH NOP56 SRSF4 NUCKS1 ATP5F1C ABCE1 MACF1 PABPC4 PHB2 LAPTM4B TMSB10 SRSF10 PSMA2 ST13 CDC42 SMARCA5 CLSPN ATP5MK MYL12A ITM2B ATP5MJ MRPL52 ATP1B3 H1-5 PARP1 PPP1CC NDUFA12 ATP6V1G1 ELOB LSM3 PPDPF ILF2 DYNLL1 JUND MRPS34 GUK1 RRM2 TCEA1 LRRC59 CSDE1 DDX5 TPR DUT DDX39B NDUFS7 MRPL40 CIRBP NUP214 MZT2A PRPF40A SNRPC RHOA CHD4 UCHL5 AURKAIP1 ARL6IP4 EIF3A EIF2S2 LYL1 ALYREF EIF5B CELF2 STRAP RTN4 PCMT1 GDI2 PSMD1 MRPS23 BEX4 COX8A PCBP1 EIF2S3 TOMM22 CYBA PSMA1 EPRS1 OLA1 YWHAQ UBE2D3 BZW1 CENPX SRP72 NDUFS3 PTBP1 TAF1D TFRC TYMS COPE KHDRBS1 ATP6V0B TBCA GTF2A2 SMC4 PFDN2 SEC61G KDM1A BCLAF1 GART MORF4L1 LSM5 EIF3L CDC123 MRTO4 GTF3A SEM1 ARPC2 METTL5 SEC61B SF3B5 PDIA6 DEK POLR2E DDX39A SNX5 HDDC2 CIB1 DAD1 MRPL12 DDX18 NOP53 JTB HDLBP ZMYM4 GTPBP4 LMNB1 MAT2A ANP32E LBR MTHFD2 HIC2 TFDP1 MCM3 GTF2I ASH2L G3BP2 RBMX CALM1 EIF3G PCBP2 PKM RPL7L1 DNAJA1 MYL12B PSMD12 SRP54 DKC1 SMC1A HIGD2A TTC3 SF3B2 KRT10 POLR2F ARF1 SERP1 CAP1 CXXC5 SEPTIN7 PPIB MRPS24 RPS19BP1 CENPF TMX2 LARS1 GLRX3 SSRP1 EEF1E1 TRIM28 ARPC5 CLTA PCNA HDGF GYPA NICOL1 ANAPC11 EIF5 PLEKHJ1 RHOBTB3 WDR43 LYPLA1 NTMT1 SUZ12 TDG UBE2B LSM8 MAZ COX6C EIF4G1 GSPT1 EIF4EBP1 RBM17 MCM7 ATP5ME BRIX1 THAP7 TSR1 PAK2 ATP5PB GTF3C6 SMARCA4 GRB2 RRP1B PDE4DIP TXN2 C19ORF53 RABL6 MYB ELOC EIF3B PUF60 VPS29 MCM6 HADHA TUBB4B MDN1 MSH2 COPS5 MGST1 AP2S1 LIMD2 NDUFB11 MTIF2 OST4 CSNK1A1 NDUFB3 TPM3 ANXA5 RBX1 TLN1 NDUFB7 ERP29 LAMTOR5 SPEN PSMD7 NDUFA5 SLBP EMP3 TSN VASP CPED1 IARS1 CHCHD10 NOP14 UBE2V1 PSMA3 QPRT NDUFB8 NOP58 UFM1 MYL4 SRSF5 PSMC1 YARS1 DDX1 BBLN RSRC2 MRPS10 HNRNPH3 UBE2S SIVA1 CENPU NDUFA2 ZC3H15 DNAJC7 ANKRD17 CTAG2 MRPS7 NONO TIMM8B JPT1 TIMM10 CISD1 ACP1 MRPS21 FBXO45 LAPTM5 COCH SNAP29 OSBPL8 BRD7 DCTPP1 TEX30 SF3A3 TOP2B FH EIF6 PSMD2 EIF2B3 DTYMK IARS2 UBE2M LMO2 RAD23B HBS1L RAD23A CAPRIN1 GMPS CDK4 MRPL18 ACAT2 MCTS1 SMCHD1 SCAF11 GPBP1 GTSF1 H1-3 BZW2 MAP2K2 SEPTIN11 NME4 IPO7 VDAC3 SNX3 UBE2V2 AUP1 MRPL4 TRIP12 SLC39A3 MRPL15 U2SURP ENSA PPAT ISOC2 LUC7L3 CSNK2A2 NDUFAF2 TMCO1 EDF1 DCUN1D5 HEATR1 H2AC6 POP7 GAL MRPL21 PYURF XRN2 GYPC LAMTOR1 EI24 PPP4C SPCS2 UFC1 PDCD5 CD81 SNRPD2 TOP1 ACIN1 MAPRE1 COX20 AHCTF1 SLC25A19 KPNA2 ZNF207 VPS35 MCM5 ZNF326 DYNC2I2 SKIC8 PPP1CA RBM4 PHPT1 STOML2 ATP2A2 RAB8A VRK1 ATF4 GARS1 SUGT1 IFT25 FHL3 SSR1 TALDO1 BCL7C SLC43A3 PGK1 TLE5 PSMB7 SNRNP40 PPID SLIRP POLR2L DGCR6L C9ORF78 IPO9 PABPN1 TIMM17A KDELR1 BOP1 ZNRD2 TMEM183A SMC3 NHP2 PYCR2 VPS26A SKP2 ATP6V1F RPL36AL TRUB2 PRR13 NUBP2 MSN PAIP2 EIF4A2 EIF3D HSBP1 ACTR3 GMNN SSR3 ATIC TXNL4A ATP6V1E1 EPB41L2 SDHA SSU72 UBTF TMED9 RBBP6 HNRNPA0 DNPH1 MYCBP2 RAB5IF CTSC HDAC1 H2BC11 CBX5 REXO1 YWHAG PCM1 BPTF EXOSC8 SAP18 DDB1 PPIF KRTCAP2 BCAT1 POLR2K NDUFV2 NOP16 PRDX4 RHOC SRPK1 MRPL27 DNMT1 MAP1LC3B HMGN3 BLM VAPA SEC63 NGRN CTPS1 KTN1 ARPC5L CKS1B GNL3 DDA1 ILF3 NR6A1 MRPL3 HSPH1 PRDX5 MGST2 THUMPD1 RPS6KB2 EXOSC7 NDUFB5 DRAP1 BAG2 ABCF1 MRPL13 SNRNP25 MRPL42 POLR3K UQCRFS1 RAB10 HK1 WDR74 ENY2 OCIAD1 DHFR DNAJC9 SEC31A PHF19 ESD GSTO1 DCAF13 PCNP XPO1 RRM1 CUL3 LSM2 ACADM GNAI3 GABARAP COPRS CSE1L LYAR GLRX5 DNAJB11 AHSA1 CSTB RPAIN TRIM27 RRP7A NDUFV3 FKBP3 ZRANB2 PSMD11 TMEM165 METTL21A SNX9 FXR1 MRPL47 NPM3 ZWINT MRPS26 NFKBIA CAMTA1 CDV3 CHD9 MLEC TRIAP1 WDR33 CHEK1 C19ORF25 SPART ZNF706 MAD2L2 PAGR1 ZNF593 SLC1A5 NUDCD2 LIMS1 NDUFB6 PURA SRRM1 RUVBL2 P4HB WDR18 PIH1D1 CD55 COA1 MEF2C ARID3A TMEM167A PNRC2 PYCR1 ZNF428 URI1 DBI NOL10 DNAJC21 RIF1 ETF1 PDCL3 ADI1 RNASEH1 TMBIM6 SETD2 CCDC12 AK2 RAB11A ATP5PD UBXN4 MACROH2A1 TMPO YRDC MYCBP KHSRP RFC2 NAA10 PSMD9 UBE2I PSMC5 DERL1 ABHD17A FAM136A ARID4B SBDS MRPS35 ETFA TMEM59 SARNP NOC2L EZH2 GRSF1 CNPY2 MRPL20 TMEM258 BTF3L4 CAND1 KMT2C PTCD3 SCP2 HP1BP3 GOLGA4 DIS3 GLRX2 PIN1 NOL7 FANCI SEC11A NR2F2 FAF1 KRAS KNOP1 PDCD6 SPCS3 TXNRD1 CIAO2B PTMS PSMA5 PAPSS1 PPAN SMIM12 DHX29 EPB41 ATRX CA8 PGD HELLS CAPZA1 MYDGF CALU ZCCHC17 CAPZB CD47 YBX3 ZNF644 DARS1 ZNF146 KEAP1 PNISR PAXBP1 ISCU MRPS11 ELOF1 NDUFC1"
+        },
+        "expr0_nonzero": 6219,
+        "expr0_max": 5.6603569984436035
+      }
+    },
+    "kg_num_genes": 19881,
+    "kg_word_count_stats": {
+      "min": 1,
+      "median": 142.0,
+      "mean": 189.4314169307379,
+      "max": 499
+    },
+    "kg_samples": {
+      "MYC": "MYC\nMYC functional EP300\nMYC functional BIN1\nMYC functional MAX\nMYC functional TRRAP\nMYC functional ZBTB17\nMYC functional BRCA1\nMYC functional FBXW7\nMYC functional CDKN2A\nMYC functional TP53\nMYC functional KAT2A\nMYC functional GSK3B\nMYC functional E2F1\nMYC functional CDCA7L\nMYC functional SMAD3\nMYC functional HIF1A\nMYC functional DNMT3A\nMYC functional HDAC1\nMYC functional KAT2B\nMYC functional SKP1",
+      "TP53": "TP53\nTP53 functional SIRT1\nTP53 functional RPA1\nTP53 functional MDM2\nTP53 functional CREBBP\nTP53 functional EP300\nTP53 functional DAXX\nTP53 functional SFN\nTP53 functional HIF1A\nTP53 functional HDAC1\nTP53 functional HSP90AA1\nTP53 functional ATM\nTP53 functional MDM4\nTP53 functional CHEK2\nTP53 functional BCL2\nTP53 functional BCL2L1\nTP53 functional PPP1R13L\nTP53 functional BRCA1\nTP53 functional CDKN1A",
+      "BCL2L11": "BCL2L11\nBCL2L11 functional BCL2L2\nBCL2L11 functional BCL2A1\nBCL2L11 functional MCL1\nBCL2L11 functional BCL2L1\nBCL2L11 functional DYNLL1\nBCL2L11 functional BCL2\nBCL2L11 functional BAX\nBCL2L11 functional BAK1\nBCL2L11 functional PMAIP1\nBCL2L11 functional BCL2L10\nBCL2L11 functional BECN1\nBCL2L11 functional FOXO3\nBCL2L11 functional BID\nBCL2L11 functional BBC3\nBCL2L11 functional MAPK3\nBCL2L11 functional",
+      "CD274": "CD274\nCD274 functional CD80\nCD274 functional PDCD1\nCD274 functional CTLA4\nCD274 functional HAVCR2\nCD274 functional CD28\nCD274 functional PDCD1LG2\nCD274 functional ICOS\nCD274 functional STAT3\nCD274 functional LAG3\nCD274 functional TIGIT\nCD274 functional CD86\nCD274 functional PTPN11\nCD274 functional BTLA\nCD274 functional CD8A\nCD274 functional CD4\nCD274 functional FOXP3\nCD274 functional MTUS1\nCD274 f",
+      "GPNMB": "GPNMB\nGPNMB functional EGFR\nGPNMB functional PTK6\nGPNMB functional TMSB10\nGPNMB functional TYRP1\nGPNMB functional LRRK2\nGPNMB functional ANXA5\nGPNMB functional CD44\nGPNMB functional SDC4\nGPNMB functional HBEGF\nEGFR functional PTK6\nEGFR functional ANXA5\nEGFR functional CD44\nEGFR functional SDC4\nEGFR functional HBEGF\nPTK6 functional LRRK2\nANXA5 functional CD44\nCD44 functional HBEGF"
+    },
+    "decoders_info": {
+      "tahoe": {
+        "config": {
+          "input_dim": 12,
+          "hidden_dims": [
+            32,
+            32,
+            32
+          ]
+        },
+        "num_mean_delta_genes": 19720,
+        "state_dict_shapes": {
+          "bn0.num_batches_tracked": [],
+          "mlp.0.num_batches_tracked": [],
+          "bn0.bias": [
+            13
+          ],
+          "bn0.running_mean": [
+            13
+          ],
+          "bn0.running_var": [
+            13
+          ],
+          "bn0.weight": [
+            13
+          ],
+          "mlp.0.bias": [
+            13
+          ],
+          "mlp.0.running_mean": [
+            13
+          ],
+          "mlp.0.running_var": [
+            13
+          ],
+          "mlp.0.weight": [
+            13
+          ],
+          "mlp.1.bias": [
+            32
+          ],
+          "mlp.1.weight": [
+            32,
+            13
+          ],
+          "mlp.3.bias": [
+            32
+          ],
+          "mlp.3.weight": [
+            32,
+            32
+          ],
+          "mlp.5.bias": [
+            32
+          ],
+          "mlp.5.weight": [
+            32,
+            32
+          ],
+          "mlp.7.bias": [
+            1
+          ],
+          "mlp.7.weight": [
+            1,
+            32
+          ]
+        },
+        "total_decoder_params": 2699
+      },
+      "k562": {
+        "config": {
+          "input_dim": 12,
+          "hidden_dims": [
+            32,
+            32,
+            32
+          ]
+        },
+        "num_mean_delta_genes": 18238,
+        "state_dict_shapes": {
+          "bn0.num_batches_tracked": [],
+          "mlp.0.num_batches_tracked": [],
+          "bn0.bias": [
+            13
+          ],
+          "bn0.running_mean": [
+            13
+          ],
+          "bn0.running_var": [
+            13
+          ],
+          "bn0.weight": [
+            13
+          ],
+          "mlp.0.bias": [
+            13
+          ],
+          "mlp.0.running_mean": [
+            13
+          ],
+          "mlp.0.running_var": [
+            13
+          ],
+          "mlp.0.weight": [
+            13
+          ],
+          "mlp.1.bias": [
+            32
+          ],
+          "mlp.1.weight": [
+            32,
+            13
+          ],
+          "mlp.3.bias": [
+            32
+          ],
+          "mlp.3.weight": [
+            32,
+            32
+          ],
+          "mlp.5.bias": [
+            32
+          ],
+          "mlp.5.weight": [
+            32,
+            32
+          ],
+          "mlp.7.bias": [
+            1
+          ],
+          "mlp.7.weight": [
+            1,
+            32
+          ]
+        },
+        "total_decoder_params": 2699
+      },
+      "parse": {
+        "config": {
+          "input_dim": 12,
+          "hidden_dims": [
+            32,
+            32,
+            32
+          ]
+        },
+        "num_mean_delta_genes": 18330,
+        "state_dict_shapes": {
+          "bn0.num_batches_tracked": [],
+          "mlp.0.num_batches_tracked": [],
+          "bn0.bias": [
+            13
+          ],
+          "bn0.running_mean": [
+            13
+          ],
+          "bn0.running_var": [
+            13
+          ],
+          "bn0.weight": [
+            13
+          ],
+          "mlp.0.bias": [
+            13
+          ],
+          "mlp.0.running_mean": [
+            13
+          ],
+          "mlp.0.running_var": [
+            13
+          ],
+          "mlp.0.weight": [
+            13
+          ],
+          "mlp.1.bias": [
+            32
+          ],
+          "mlp.1.weight": [
+            32,
+            13
+          ],
+          "mlp.3.bias": [
+            32
+          ],
+          "mlp.3.weight": [
+            32,
+            32
+          ],
+          "mlp.5.bias": [
+            32
+          ],
+          "mlp.5.weight": [
+            32,
+            32
+          ],
+          "mlp.7.bias": [
+            1
+          ],
+          "mlp.7.weight": [
+            1,
+            32
+          ]
+        },
+        "total_decoder_params": 2699
+      },
+      "norman": {
+        "config": {
+          "input_dim": 12,
+          "hidden_dims": [
+            32,
+            32,
+            32
+          ]
+        },
+        "num_mean_delta_genes": 18149,
+        "state_dict_shapes": {
+          "bn0.num_batches_tracked": [],
+          "mlp.0.num_batches_tracked": [],
+          "bn0.bias": [
+            13
+          ],
+          "bn0.running_mean": [
+            13
+          ],
+          "bn0.running_var": [
+            13
+          ],
+          "bn0.weight": [
+            13
+          ],
+          "mlp.0.bias": [
+            13
+          ],
+          "mlp.0.running_mean": [
+            13
+          ],
+          "mlp.0.running_var": [
+            13
+          ],
+          "mlp.0.weight": [
+            13
+          ],
+          "mlp.1.bias": [
+            32
+          ],
+          "mlp.1.weight": [
+            32,
+            13
+          ],
+          "mlp.3.bias": [
+            32
+          ],
+          "mlp.3.weight": [
+            32,
+            32
+          ],
+          "mlp.5.bias": [
+            32
+          ],
+          "mlp.5.weight": [
+            32,
+            32
+          ],
+          "mlp.7.bias": [
+            1
+          ],
+          "mlp.7.weight": [
+            1,
+            32
+          ]
+        },
+        "total_decoder_params": 2699
+      }
+    }
+  }
+}
